@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ostéopathe Lucas FROPPIER - Génissiat</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body class="font-sans bg-gray-50 text-gray-800">
+  <!-- Header -->
+  <header class="bg-blue-900 text-white p-6 shadow-md">
+    <div class="max-w-5xl mx-auto flex justify-between items-center">
+      <h1 class="text-2xl font-bold">Lucas FROPPIER</h1>
+      <nav>
+        <ul class="flex gap-6">
+          <li><a href="#osteopathie" class="hover:underline">Ostéopathie</a></li>
+          <li><a href="#apropos" class="hover:underline">À propos</a></li>
+          <li><a href="#horaires" class="hover:underline">Horaires</a></li>
+          <li><a href="#contact" class="hover:underline">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="bg-blue-100 text-center py-16">
+    <h2 class="text-4xl font-bold mb-4">Ostéopathe à Génissiat</h2>
+    <p class="text-lg max-w-2xl mx-auto">Au service de votre santé et de votre bien-être, je vous accueille dans mon cabinet au 2 chemin des écoliers, 01200 Génissiat.</p>
+    <a href="https://www.doctolib.fr" target="_blank" class="mt-6 inline-block bg-blue-700 text-white px-6 py-3 rounded-xl shadow hover:bg-blue-800 transition">Prendre rendez-vous</a>
+  </section>
+
+  <!-- Qu'est-ce que l’ostéopathie -->
+  <section id="osteopathie" class="max-w-5xl mx-auto py-12 px-6">
+    <h3 class="text-2xl font-bold mb-4">Qu’est-ce que l’ostéopathie ?</h3>
+    <p class="mb-4">L’ostéopathie est une thérapie manuelle qui vise à prévenir, diagnostiquer et traiter les dysfonctionnements de la mobilité des tissus du corps humain. Elle repose sur une approche globale du patient, considérant que toute perte de mobilité peut altérer l’équilibre de l’organisme et être à l’origine de troubles fonctionnels.</p>
+    <p>Elle s’adresse à tous : nourrissons, enfants, adultes, sportifs et seniors.</p>
+  </section>
+
+  <!-- A propos -->
+  <section id="apropos" class="bg-gray-100 py-12 px-6">
+    <div class="max-w-5xl mx-auto">
+      <h3 class="text-2xl font-bold mb-4">À propos</h3>
+      <p class="mb-4">Je suis Lucas FROPPIER, ostéopathe diplômé, installé à Génissiat. J’ai à cœur d’accompagner mes patients avec écoute et précision afin de soulager leurs douleurs et améliorer leur qualité de vie.</p>
+      <p>Je suis également l’ostéopathe officiel de l’équipe de rugby <strong>USBC Valserhône</strong>, ce qui me permet d’apporter mon expertise dans le suivi et la récupération des sportifs.</p>
+    </div>
+  </section>
+
+  <!-- Horaires -->
+  <section id="horaires" class="max-w-5xl mx-auto py-12 px-6">
+    <h3 class="text-2xl font-bold mb-4">Horaires d’ouverture</h3>
+    <ul class="list-disc ml-6">
+      <li>Lundi, Mardi, Jeudi, Vendredi : 10h00 - 12h15 / 13h30 - 19h30</li>
+      <li>Mercredi : 08h00 - 12h30 / 13h30 - 18h30</li>
+      <li>Samedi : 08h00 - 12h30</li>
+    </ul>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="bg-blue-50 py-12 px-6">
+    <div class="max-w-5xl mx-auto">
+      <h3 class="text-2xl font-bold mb-4">Contact</h3>
+      <p class="mb-2">📍 2 chemin des écoliers, 01200 Génissiat</p>
+      <p class="mb-2">📞 <a href="tel:+33781767848" class="text-blue-700">07 81 76 78 48</a></p>
+      <p class="mb-2">📧 <a href="mailto:froppierlucas.osteopathe@gmail.com" class="text-blue-700">froppierlucas.osteopathe@gmail.com</a></p>
+      <p class="mb-6">📅 Rendez-vous en ligne via <a href="https://www.doctolib.fr" target="_blank" class="text-blue-700">Doctolib</a></p>
+
+      <!-- Google Maps -->
+      <div class="mt-6">
+        <iframe class="w-full h-80 rounded-xl shadow" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2772.9940996794116!2d5.792!3d46.098!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x478c4f7d3c9f9f1b%3A0x1234567890abcdef!2s2%20Chemin%20des%20%C3%89coliers%2C%2001200%20G%C3%A9nissiat!5e0!3m2!1sfr!2sfr!4v1699999999999" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-blue-900 text-white text-center py-6">
+    <p>&copy; 2025 Lucas FROPPIER - Ostéopathe à Génissiat</p>
+  </footer>
+</body>
+</html>
